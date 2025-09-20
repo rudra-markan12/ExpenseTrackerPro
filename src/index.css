@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.dark {
+  background-color: #1f2937; /* Dark gray background */
+  color: #ffffff; /* White text */
+}
+.dark .bg-gray-100 {
+  background-color: #374151; /* Darker gray for buttons */
+}
